@@ -1,6 +1,8 @@
 Week05Theory\Example04\Employee.class
 Week01Lab\Example02.class
+Week09Theory\Example04\Test.class
 Week03Theory\Example09.class
+Week09Theory\Test.class
 Week04Theory\Example06.class
 Week01Theory\Example01.class
 Week01Theory\Example11.class
@@ -32,6 +34,7 @@ Week02Theory\Example09.class
 Week04Lab\Example01.class
 Week04Theory\Example03.class
 Week08Lab\Example02\NewClass.class
+Week09Theory\Department.class
 Week03Lab\Example01.class
 Week02Theory\Example14.class
 Week03Theory\Example06.class
@@ -60,10 +63,14 @@ Week04Theory\Example02.class
 Week03Lab\Example03.class
 Week01Lab\Example03.class
 Week02Lab\Example03.class
+Week09Theory\Example02\Car.class
+Week09Theory\Example02\Test.class
 Week08Theory\Example09\TestNull.class
+Week09Theory\Factory.class
 Week04Lab\Example03_1.class
 Week04Theory\Example08.class
 Week03Theory\Example16.class
+Week09Theory\Example03\Test.class
 Week04Lab\Example05_1.class
 Week05lab\Example04.class
 Week08Theory\Example11.class
@@ -76,7 +83,10 @@ Week02Theory\Example02.class
 Week02Theory\Example12.class
 Week03Lab\Example01_1.class
 Week04Lab\Example03.class
+Week09Theory\Example03\Employee.class
+Week09Theory\Example04\Car.class
 Week01Theory\Example08.class
+Week09Theory\Example01.class
 Week02Theory\Example05.class
 Week01Theory\Example18.class
 Week08Theory\Example01\Car.class
@@ -89,6 +99,7 @@ Week05Theory\Example05\Test.class
 Week03Lab\Example05.class
 Week04Theory\Example07.class
 Week02Lab\Example01.class
+Week09Theory\Employee.class
 Week08Lab\Example01\Test.class
 Week03Theory\Example15.class
 Week03Theory\Example18.class
@@ -97,9 +108,11 @@ Week05lab\Example01.class
 Week08Theory\Example01\Test.class
 Week05Theory\Example05\Employee.class
 Week08Lab\Example01\Employee.class
+Week09Lab\Employee.class
 Week05Theory\Example05\Factory.class
 Week01Lab\Example04.class
 Week02Lab\Example04.class
+Week09Lab\Example01.class
 Week01Theory\Example02.class
 Week01Lab\Example01.class
 Week05Theory\Example04\Test.class
@@ -131,5 +144,6 @@ Week02Theory\Example04.class
 Week04Lab\Example01_1.class
 Week01Lab\Example06.class
 Week01Theory\Example12.class
+Week09Lab\Factory.class
 Week05Theory\Example04\MyMath.class
 Week01Theory\Example07.class
